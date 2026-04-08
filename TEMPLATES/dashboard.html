@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #43e97b, #38f9d7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 350px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #d49569;
+            color: rgb(156, 35, 172);
+            border: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d1d731;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Welcome, {{ name }}!</h1>
+
+    <p><b>Email:</b> {{ email }}</p>
+    <p><b>Phone:</b> {{ phone }}</p>
+
+    <a href="/edit">
+        <button>Edit Details</button>
+    </a>
+</div>
+
+</body>
+</html>

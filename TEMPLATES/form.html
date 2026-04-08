@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #344350, #00f2fe);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: rgb(126, 83, 113);
+            padding: 30px;
+            border-radius: 10px;
+            width: 320px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 95%;
+            padding: 10px;
+            background: #6cb9bd;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #71a3af;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Login Form</h2>
+
+    <form action="/submit" method="post">
+        <input type="text" name="name" placeholder="Name" value="{{ name or '' }}" required>
+        <input type="email" name="email" placeholder="Email" value="{{ email or '' }}" required>
+        <input type="text" name="phone" placeholder="Phone Number" value="{{ phone or '' }}" required>
+        <input type="password" name="password" placeholder="Password" value="{{ password or '' }}" required>
+        
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
